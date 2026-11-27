@@ -1,8 +1,8 @@
 # Client Portfolio
 
-A portfolio website for a cosmetologist, built with **Gatsby**, **Tailwind CSS** and **Framer Motion**. Content and images are managed in **Contentful** (a headless CMS), so the client can update the gallery without touching code. Large images are lazy-loaded to keep the site fast on mobile.
+A portfolio website for a makeup and nail artist, built with **Gatsby**, **Tailwind CSS** and **Framer Motion**. Content and images are managed in **Contentful** (a headless CMS), so the client can update the gallery without touching code. Large images are lazy-loaded to keep the site fast on mobile.
 
-**Live:** https://nainamakeover.vercel.app
+![Portfolio home page: hero with the artist's name and a bridal makeup photo](.github/preview.jpg)
 
 ## Run locally
 
